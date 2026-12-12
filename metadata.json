@@ -1,0 +1,6 @@
+{
+  "name": "SIBI Vision — Penerjemah Bahasa Isyarat Live",
+  "description": "Aplikasi penerjemah bahasa isyarat SIBI (Sistem Isyarat Bahasa Indonesia) berbasis Computer Vision real-time dengan deteksi 21 titik sendi tangan dan kamus interaktif.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
